@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="static/css/bootstrap.min.css">
+    <link rel="stylesheet" href="static/css/custom.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+<!--Start of navigation-->
+<nav class="navbar navbar-expand-lg bg-danger">
+  <div class="container-fluid text-white">
+    <a class="navbar-brand text-white" href="#">Deepseek</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">About Us</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Courses
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">React JS</a></li>
+            <li><a class="dropdown-item" href="#">DataScience</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Machine Learning</a></li>
+          </ul>
+            <li class="nav-item">
+          <a class="nav-link" href="#">Contact Us</a>
+        </li>
+<!--        </li>-->
+<!--        <li class="nav-item">-->
+<!--          <a class="nav-link disabled" aria-disabled="true">Disabled</a>-->
+<!--        </li>-->
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!--End of navigation-->
+
+<!--Start of carousel-->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel"><span class="border border-1"></span>
+  <div class="carousel-inner">
+    <div class="carousel-item active">        <img src="static/images/bmw.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item h-25 w">
+      <img src="static/images/raph.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/power.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--End of carousel-->
+<div class="container-fluid bg-info mb-3 text-danger-emphasis text-center">
+    <h1>Welcome to Bootstrap</h1>
+</div>
+<div class="container">
+    <div class="row text-primary">
+        <div class="col-4 text-success">
+            <h2>Column one</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deleniti hic laborum mollitia? Animi atque beatae, enim illo nulla quasi temporibus.</p>
+
+        </div>
+        <div class="col-4 text-secondary">
+            <h2>Column two</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deleniti hic laborum mollitia? Animi atque beatae, enim illo nulla quasi temporibus.</p>
+
+        </div>
+        <div class="col-4 text-danger-emphasis">
+            <h2>Column three</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Deleniti hic laborum mollitia? Animi atque beatae, enim illo nulla quasi temporibus.</p>
+
+        </div>
+    </div>
+</div>
+<div class="container mt-4 ">
+    Voice
+    <div class="row">
+        <div class="col-4">
+            <div class="card" style="width: 18rem;">
+  <img src="static/images/saf.png" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-success">Tariffs</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-success">Explore Offers</a>
+  </div>
+</div>
+        </div>
+        <div class="col-4">
+            <div class="card" style="width: 18rem;">
+  <img src=static/images/saf2.png class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-success">Safaricom VoLTE</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-success">Find Out More</a>
+  </div>
+</div>
+        </div>
+        <div class="col-4">
+            <div class="card" style="width: 18rem;">
+  <img src="static/images/saf3.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title text-success">Reverse call</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-success">Learn more</a>
+  </div>
+</div>
+        </div>
+    </div>
+</div>
+<button class="btn btn-success"><i class="bi bi-whatsapp"></i>Whatsapp</button>
+
+
+
+
+<script src="static/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
